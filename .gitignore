@@ -1,0 +1,27 @@
+
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+
+# Compiled Binaries (Crucial for your project)
+*.pyd
+*.so
+*.dll
+*.dylib
+
+# Runtime Cache
+cache/
+
+# Data (Assuming large map files)
+data/
+
+# --- Frontend ---
+node_modules/
+dist/
+build/
+.DS_Store
+
+*.pkl
+*.graphml
